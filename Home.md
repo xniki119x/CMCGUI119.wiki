@@ -9,6 +9,6 @@ Welcome to the CMCGUI119 wiki!
 * `MIDDLE_LEFT`     x = 0, y = windowHeight/2;
 * `MIDDLE_CENTER`   x = windowWidth/2, y = windowHeight/2;
 * `MIDDLE_RIGHT`    x = windowWidth, y = windowHeight/2;
-* `BOTTOM_LEFT`     x = 0, y = windowHeight/4 + 48;
+* `BOTTOM_LEFT`     x = 0, y = windowHeight;
 * `BOTTOM_CENTER`   x = windowWidth/2, y = windowHeight;
 * `BOTTOM_RIGHT`    x = windowWidth, y = windowHeight;
