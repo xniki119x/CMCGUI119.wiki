@@ -1,7 +1,7 @@
-Welcome to the CMCGUI119 wiki!
+Добро пожаловать в CMCGUI119 wiki!
 
-# Anchor types
-`anchor` parameter in json config.
+# Типы якорей
+`anchor` параметр в json конфиге.
 * `DEFAULT`         x= windowWidth/2, y = windowHeight/4 + 48;
 * `TOP_LEFT`        x = 0, y = 0;
 * `TOP_CENTER`      x = windowWidth/2, y = 0;
